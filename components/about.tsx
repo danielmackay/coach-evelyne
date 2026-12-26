@@ -31,8 +31,8 @@ export function About() {
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden bg-secondary">
               <img
-                src="/female-fitness-trainer-coaching-client-gym-workout.jpg"
-                alt="Evelyne coaching a client"
+                src="/evelyne-coaching-ring-hang.jpg"
+                alt="Evelyne guiding a client hanging from gymnastic rings"
                 className="object-cover w-full h-full"
               />
             </div>

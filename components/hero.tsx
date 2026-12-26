@@ -61,7 +61,7 @@ export function Hero() {
           <div className="relative">
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-secondary">
               <img
-                src="/professional-female-personal-trainer-fitness-coach.jpg"
+                src="/evelyne-portrait.jpg"
                 alt={`${siteConfig.name} - Personal Trainer`}
                 className="object-cover w-full h-full"
               />
